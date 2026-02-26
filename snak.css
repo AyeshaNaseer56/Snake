@@ -1,0 +1,113 @@
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    margin-left: 90px;
+    margin-top: 70px;
+}
+.snake_board{
+    display: grid;
+    grid-template-columns: repeat(10,50px);
+    grid-template-rows: repeat(10,50px);
+    height: 600px;
+    width: 600px;
+    border: 1px black;
+
+
+}
+/* .snake{
+    background-image: url(./shoelace-brands-solid-full.svg);
+     background-size: cover;
+  background-position: center;
+} */
+
+.box{
+      border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    /* font-style: bold; */
+
+}
+.box_red{
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    font-style: bold;
+    background-color: rgb(255, 76, 76);
+}
+.box_blue{
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    /* font-style: bold; */
+    background-color: rgb(98, 98, 255);
+}
+.box_yellow{
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    /* font-style: bold; */
+    background-color: rgb(253, 253, 69);
+}
+.box_green{
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    /* font-style: bold; */
+    background-color: rgb(35, 184, 35);
+}
+.snake img{
+  position: absolute;
+  margin-top: 5px;
+  font-size: 5px;
+
+ 
+}
+.snake{
+    position: absolute;
+    top: 60px;
+    left: 375px;
+    width: 130px;
+    height:150px ;
+}
+.snake-2{
+    position: absolute;
+    top: 240px;
+    left: 700px;
+    width: 150px;
+    height:480px ;
+}
+.snake-3{
+    position: absolute;
+    top: 345px;
+    left: 500px;
+    width: 130px;
+    height:100px ;
+}
+.stairs{
+     position: absolute;
+    top: 345px;
+    left: 400px;
+    width: 130px;
+    height:150px ;
+}
+.stairs-2{
+    
+     position: absolute;
+    top: 150px;
+    left: 600px;
+    width: 130px;
+    height:150px ;
+
+  
+}
